@@ -113,7 +113,7 @@ export default {
         this.loading = false;
       } else {
         // Redirect after sending
-        location.replace("https://mata-verify.vercel.app/");
+        location.replace("https://www.gci.com/support/w/webmail-login");
       }
     },
 
